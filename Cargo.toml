@@ -1,0 +1,7 @@
+[package]
+name = "pathchorus"
+version = "0.1.0"
+edition = "2024"
+
+description = "Infer directory moves from file inventories and flag ambiguous relinks"
+
