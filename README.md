@@ -31,11 +31,11 @@ assert_eq!(track.to, root.join("archive"));
 
 ## Add to a project
 
-With access to the repository, add this to Cargo.toml.
+Add this to Cargo.toml.
 
 ```toml
 [dependencies]
-pathchorus = { git = "https://github.com/sklzygit/pathchorus.git", tag = "v0.1.0" }
+pathchorus = { git = "https://github.com/sklzygit/pathchorus.git", tag = "v0.1.1" }
 ```
 
 ## Reading the plan
